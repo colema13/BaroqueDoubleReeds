@@ -159,3 +159,47 @@ header {
     border: 1px solid #A58A53;
     display: block;
 }
+
+/* =========================
+   CITATIONS
+========================= */
+
+.citation {
+    font-family: 'EB Garamond', serif;
+    font-size: 0.7em;
+    vertical-align: super;
+    margin-left: 2px;
+}
+
+.citation a {
+    color: #DEB035;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.citation a:hover {
+    color: #F5D477;
+    text-decoration: underline;
+}
+
+/* =========================
+   FOOTNOTES
+========================= */
+
+.footnotes {
+    border-top: 1px solid #DEB035;
+    margin-top: 40px;
+    padding-top: 15px;
+    font-size: 0.9rem;
+    color: #B8A77A;
+}
+
+.footnotes a {
+    color: #DEB035;
+    text-decoration: none;
+}
+
+.footnotes a:hover {
+    color: #F5D477;
+    text-decoration: underline;
+}
